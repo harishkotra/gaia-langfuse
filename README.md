@@ -7,6 +7,9 @@ A Streamlit application demonstrating seamless integration between Gaia Node (wi
 
 This demo showcases how developers can leverage Gaia Node's OpenAI-compatible API with Langfuse's powerful observability platform to build, monitor, and optimize AI agents and inference pipelines. The integration provides automatic tracing, performance monitoring, and rich analytics for all your AI operations.
 
+<img width="1014" height="1636" alt="gaia-langfuse-1" src="https://github.com/user-attachments/assets/a73f7a21-f9c6-4ca9-806f-81afeb3dcfe4" />
+<img width="1934" height="1237" alt="gaia-langfuse" src="https://github.com/user-attachments/assets/09b87fc4-6ab8-4092-a6b4-a1bdc448b8fb" />
+
 ## ✨ Key Features
 
 - **Automatic Tracing**: Every Gaia Node API call is automatically traced in Langfuse
